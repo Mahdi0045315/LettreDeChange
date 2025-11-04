@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\LettreDeChange\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Client.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EcheancePolice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ListePoliceNonPayee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ImprimerEcheance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ImprimerTraites.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ListeEcheanceNonPayee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

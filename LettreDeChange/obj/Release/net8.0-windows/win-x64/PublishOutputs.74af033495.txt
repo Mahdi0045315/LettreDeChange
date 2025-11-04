@@ -1,0 +1,9 @@
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\LettreDeChange.pdb
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\D3DCompiler_47_cor3.dll
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\PenImc_cor3.dll
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\PresentationNative_cor3.dll
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\vcruntime140_cor3.dll
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\wpfgfx_cor3.dll
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\Models.pdb
+C:\Users\lenovo\OneDrive\Bureau\Nouveau dossier\LettreDeChange.exe

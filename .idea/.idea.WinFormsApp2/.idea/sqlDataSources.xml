@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="97f8e03d-36bb-4724-bff1-7867afb52631" />
+          <option name="name" value="Microsoft SQL Server (JetBrains) (DDL)" />
+          <option name="dbmsName" value="MSSQL_LOCALDB" />
+          <option name="urls">
+            <array />
+          </option>
+          <option name="outLayout" value="File per object by schema.groovy" />
+        </State>
+      </list>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,14 @@
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\bin\Release\net8.0-windows\Models.deps.json
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\bin\Release\net8.0-windows\Models.runtimeconfig.json
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\bin\Release\net8.0-windows\Models.dll
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\bin\Release\net8.0-windows\Models.pdb
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.csproj.AssemblyReference.cache
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.AssemblyInfoInputs.cache
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.AssemblyInfo.cs
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.dll
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\refint\Models.dll
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.pdb
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\Models.genruntimeconfig.cache
+C:\Users\lenovo\OneDrive\Bureau\WinFormsApp2\Models\obj\Release\net8.0-windows\ref\Models.dll
